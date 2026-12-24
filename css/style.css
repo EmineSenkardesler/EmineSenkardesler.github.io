@@ -382,3 +382,19 @@ html.js:not(.rmotion) .tl-item.is-in{
   .card:has(> .card-visual) > .card-visual-media video,
   .card:has(> .card-visual) > .card-visual-media .media-frame img{max-height:none;width:100%;height:auto;object-fit:contain}
 }
+
+/* ===== Permaculture farm model: two stacked visuals ===== */
+.card-visual.card-visual-stack{gap:16px}
+.card-visual-stack figure{margin:0;width:100%;display:flex;flex-direction:column;gap:6px}
+.card-visual-stack figure > a{display:block;width:100%;border-radius:10px}
+.card-visual-stack figure > a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.card-visual-stack img,
+.card-visual-stack figure > a img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+.card-visual-stack figure > a:hover img{border-color:var(--accent)}
+.card-visual-stack figcaption{font-size:.84rem;line-height:1.45;color:var(--muted);text-align:left}
+.card-body .card-cta{margin-top:4px}
+.card-body .card-cta .btn{padding:9px 18px;font-size:.95rem}
+@media (min-width:900px){
+  .card:has(> .card-visual) > .card-visual.card-visual-stack{justify-content:center}
+  .card:has(> .card-visual) > .card-visual-stack img{max-height:none}
+}

@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#13294b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313294b'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23ffffff'%3EES%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=20261118a">
+<link rel="stylesheet" href="css/style.css?v=20261223a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -198,25 +198,27 @@
         </div>
       </article>
 
-
-      <!-- Crop decision (in progress) -->
-      <article class="card" id="project-decision">
-        <div class="card-visual">
-          <img src="assets/projects/decision.svg" alt="Abstract grid with a highlighted path suggesting crop choices across space" width="800" height="450" loading="lazy" decoding="async">
+      <!-- Permaculture farm model -->
+      <article class="card wide" id="project-permaculture">
+        <div class="card-visual card-visual-media card-visual-stack">
+          <figure>
+            <img src="assets/projects/permaculture-3d-print.webp" alt="Overhead view of the finished 3D-printed circular permaculture farm model: green fields and garden beds, a winding blue stream, trees, greenhouses, small buildings and ponds arranged around a central green circle" width="1200" height="900" loading="lazy" decoding="async">
+            <figcaption>3D-printed physical model (Fusion 360).</figcaption>
+          </figure>
+          <figure>
+            <a href="https://claude.ai/artifact/5YbURMzP3ECRdGwZ1wPuRw" target="_blank" rel="noopener" aria-label="Explore the interactive true-scale 3D model of the permaculture farm (opens in a new tab)">
+              <img src="assets/projects/permaculture-3d-interactive.webp" alt="Aerial view of the interactive true-scale 3D permaculture farm: a circular layout of fields, greenhouses, ponds, trees, solar panels and wind turbines set among the fields of the University of Illinois Energy Farm" width="1200" height="477" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Interactive true-scale 3D model &mdash; click to explore.</figcaption>
+          </figure>
         </div>
         <div class="card-body">
-          <h3>Crop decision support system</h3>
-          <div class="tags"><span class="tag status">In progress</span><span class="tag">Spatial data</span><span class="tag">Sequence mining</span></div>
-          <p><strong>Question:</strong> Can historical data predict the best crop for a field next year?</p>
-          <p><strong>Approach:</strong> This ongoing system combines rotation history, insurance risk, yields, prices and weather scenarios on 141,438 5&nbsp;km grid cells across the continental U.S. (2008&ndash;2024), covering six crops that make up 86% of U.S. cropland.</p>
-          <p><strong>Early results from the rotation analysis</strong> (first-order Markov chains and sequence mining):</p>
-          <ul>
-            <li>Corn&ndash;soybean is the most common transition (14.9% of all transitions).</li>
-            <li>Alfalfa is the most stable crop (84.7% stays the same year to year).</li>
-            <li>23% of grid cells grow the same crop all 17 years, and 71.5% rotate between only one or two crops.</li>
-            <li>Iowa and Illinois show the most active rotation.</li>
-          </ul>
-          <p class="note">Next steps: yield and risk models and a multi-objective crop optimizer. Results are preliminary.</p>
+          <h3>Permaculture farm model</h3>
+          <div class="tags"><span class="tag status">In progress</span><span class="tag">Education &amp; outreach</span><span class="tag">3D modeling</span><span class="tag">Fusion 360</span><span class="tag">3D printing</span></div>
+          <p>An education and outreach project built around a circular permaculture farm model. The physical 3D model was designed in Fusion 360 and produced on a 3D printer.</p>
+          <p>An interactive true-scale 3D model places the farm at the University of Illinois Energy Farm in Urbana, with walk-in and drone views.</p>
+          <p>A simulation video is coming soon.</p>
+          <p class="card-cta"><a class="btn ghost" href="https://claude.ai/artifact/5YbURMzP3ECRdGwZ1wPuRw" target="_blank" rel="noopener">Explore interactive 3D model &rarr;</a></p>
         </div>
       </article>
 
@@ -248,14 +250,14 @@
       <article class="card hackathon-card" id="hackathon-ashby-2026">
         <figure class="card-visual card-visual-media">
           <img src="assets/hackathons/ashby-2026-pathfinder.webp" alt="Four team members seated together and smiling, holding dark blue award folders; the front folder reads &ldquo;Cancer Center at Illinois&rdquo; with the Illinois &ldquo;I&rdquo; logo" width="800" height="1065" loading="lazy" decoding="async">
-          <figcaption>Our team with the award folders from the 2026 Ashby Prize in Computational Science Hackathon.</figcaption>
+          <figcaption>Team 20 (Emine Senkardesler, Asif Ali, Kavya Purunam, Mert Senkardesler), 3rd place, 2026 Ashby Prize in Computational Science Hackathon.</figcaption>
         </figure>
         <div class="card-body">
           <h3>Ashby Prize in Computational Science Hackathon &mdash; 3rd place</h3>
           <div class="tags"><span class="tag">2026</span><span class="tag">NCSA / Cancer Center at Illinois</span><span class="tag">Team 20</span><span class="tag">3rd place</span></div>
           <p class="meta">October 17&ndash;18, 2026 &middot; National Center for Supercomputing Applications (NCSA), UIUC</p>
           <p><strong>Topic:</strong> Multi-modal pathology foundation models for clinical workflows (cancer-related pathology and clinical data).</p>
-          <p>Our team built PATHfinder, a review aid that runs two frozen pathology vision&ndash;language models on colon-cancer whole-slide images, queues regions where the models disagree for human review, and drafts a report that ties claims back to measured slide data. Our team placed 3rd.</p>
+          <p>Team 20 (Emine Senkardesler, Asif Ali, Kavya Purunam, Mert Senkardesler) took 3rd place. Our team built PATHfinder, a review aid that runs two frozen pathology vision&ndash;language models on colon-cancer whole-slide images, queues regions where the models disagree for human review, and drafts a report that ties claims back to measured slide data.</p>
         </div>
       </article>
 
