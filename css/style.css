@@ -398,3 +398,14 @@ html.js:not(.rmotion) .tl-item.is-in{
   .card:has(> .card-visual) > .card-visual.card-visual-stack{justify-content:center}
   .card:has(> .card-visual) > .card-visual-stack img{max-height:none}
 }
+
+/* Academic profile links (hero + contact) */
+.profile-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:16px 0 0;font-size:.95rem;font-weight:600}
+.profile-links-label{color:var(--muted);font-weight:500}
+.profile-links a{text-decoration:underline}
+.contact-box > div:first-child{flex:1 1 520px;min-width:0}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-end;gap:12px;flex:0 0 auto}
+.contact-profiles{margin:0;justify-content:flex-end}
+.contact-profiles a{color:var(--bg)}
+.contact-profiles a:hover{color:#fff}
+@media (max-width:640px){.contact-actions{align-items:flex-start}.contact-profiles{justify-content:flex-start}}
